@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "universalreservationmvc": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
